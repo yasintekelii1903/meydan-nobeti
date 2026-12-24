@@ -1,7 +1,7 @@
 {
   "name": "Meydan Nöbeti",
   "short_name": "Meydan Nöbeti",
-  "description": "Beşiktaş Köyiçi'nde kartalı koru. Üç boyutlu meydan savunma oyunu.",
+  "description": "Kartal, aslan ya da boğa: takımını seç, meydanını koru. Üç boyutlu savunma oyunu.",
   "id": "/meydan-nobeti/",
   "start_url": "./",
   "scope": "./",
