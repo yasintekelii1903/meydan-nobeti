@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><title>Meydan Nöbeti</title>
 <meta name="claude:search" content="Meydan Nöbeti: Beşiktaş Köyiçi'nde, kartal heykelinin çevresindeki gerçek sokak planında geçen, seçimli bir hikâyeyle açılan üç boyutlu, birinci şahıs dalga savunma oyunu. Oyuncu sopayla, yerden topladığı taş ve şişelerle kartal anıtını bot arkadaşlarıyla savunur, dalga aralarında dükkândan silah alır. Siyah beyaz arayüz, akşamüstü ışığı, dokunmatik kontroller. FPS, sokak kavgası, meydan savunması.">
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0c0c0e"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json?v=3"><meta name="theme-color" content="#0c0c0e"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Meydan Nöbeti">
 <meta name="description" content="Beşiktaş Köyiçi'nde kartalı koru. Üç boyutlu meydan savunma oyunu."><meta property="og:type" content="website"><meta property="og:title" content="Meydan Nöbeti"><meta property="og:description" content="Beşiktaş Köyiçi'nde kartalı koru. Üç boyutlu meydan savunma oyunu."><meta property="og:image" content="https://yasintekelii1903.github.io/meydan-nobeti/kapak.jpg"><meta property="og:url" content="https://yasintekelii1903.github.io/meydan-nobeti/"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
@@ -1393,7 +1393,7 @@ window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; b.style.display = 'block'; });
   b.onclick = async () => { if (!ask) return; ask.prompt(); await ask.userChoice; ask = null; b.style.display = 'none'; };
   addEventListener('appinstalled', () => b.style.display = 'none');
-  if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {}));
 }
 </script>
 </body></html>
