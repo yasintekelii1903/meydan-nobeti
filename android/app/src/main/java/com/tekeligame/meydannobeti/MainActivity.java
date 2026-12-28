@@ -150,7 +150,7 @@ public class MainActivity extends Activity {
     /** Çentik payını sayfaya bildirir (eski WebView sürümleri bunu kendisi vermiyor). */
     private void paylariYaz() {
         float d = getResources().getDisplayMetrics().density;
-        web.evaluateJavascript("(function(){var s=document.documentElement.style;s.setProperty('--g-top','"
+        web.evaluateJavascript("(function(){var e=document.documentElement;if(!e)return;var s=e.style;s.setProperty('--g-top','"
                 + Math.round(ust / d) + "px');s.setProperty('--g-right','" + Math.round(sag / d)
                 + "px');s.setProperty('--g-bottom','" + Math.round(alt / d)
                 + "px');s.setProperty('--g-left','" + Math.round(sol / d) + "px');window.dispatchEvent(new Event('resize'))})()", null);

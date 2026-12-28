@@ -50,6 +50,13 @@ yaz('kopruler', js("[typeof AndroidGiris,typeof AndroidReklam,typeof AndroidPayl
 js("document.querySelector('#orkI [data-b=gir]').click();1"); time.sleep(25); cek('3-google'); yaz('google', ust(), js("(document.querySelector('#orkI .hat')||{}).textContent"))
 if 'MainActivity' not in ust(): sh('input keyevent 4'); time.sleep(5)
 js("document.querySelector('#orkI [data-b=kap]').click();1"); time.sleep(8); cek('4-menu')
+if ID == 'sincap':
+    time.sleep(90); cek('4b-menu'); js("location.reload();1"); time.sleep(75); cek('4c-menu')
+    js("document.getElementById('nw').click();1"); time.sleep(40); cek('4d-olustur'); js("document.getElementById('cok').click();1"); time.sleep(40); js("(document.querySelector('#card [data-a]')||{click(){}}).click();1"); time.sleep(40); cek('4e-oyun')
+if ID == 'meydan': js("document.getElementById('go').click();1"); time.sleep(15); js("document.getElementById('skip').click();1"); time.sleep(8); js("document.getElementById('yes').click();1"); time.sleep(25); cek('4b-oyun'); sh('input keyevent 4'); time.sleep(6); cek('4c-harita')
+if ID == 'balik': js("document.getElementById('btnStart').click();1"); time.sleep(20); cek('4b-oyun'); sh('input keyevent 4'); time.sleep(4); cek('4c-durak')
+if ID == 'turbo': js("document.getElementById('goSolo').click();1"); time.sleep(4); js("document.getElementById('start').click();1"); time.sleep(35); cek('4b-yaris'); sh('input keyevent 4'); time.sleep(4); cek('4c-durak')
+if ID == 'baskan': js("document.querySelector('[data-a=newCareer]').click();1"); time.sleep(3); js("document.querySelector('[data-a=pickClub]').click();1"); time.sleep(5); cek('4b-kariyer')
 yaz('dil degistir', js("(localStorage.setItem(ID+'_dil','tr'),1)".replace('ID', repr(ID))))
 js("Ortak.ac();1"); time.sleep(3); cek('5-hesap'); sh('input keyevent 4'); time.sleep(3); yaz('geri hesabi kapatti', js("!document.getElementById('orkH')"))
 yaz('pano', js("(AndroidPaylas.kopyala('deneme 123'),AndroidPaylas.yapistir())"), 'link', js("__link('AB12')"))
