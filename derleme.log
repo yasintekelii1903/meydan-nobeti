@@ -1,0 +1,134 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:oyunDosyalari
+> Task :app:preBuild
+> Task :app:preMagazaDebugBuild
+> Task :app:mergeMagazaDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateMagazaDebugBuildConfig
+> Task :app:javaPreCompileMagazaDebug
+> Task :app:generateMagazaDebugResValues
+> Task :app:checkMagazaDebugAarMetadata
+> Task :app:mapMagazaDebugSourceSetPaths
+> Task :app:generateMagazaDebugResources
+> Task :app:packageMagazaDebugResources
+> Task :app:createMagazaDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksMagazaDebug
+> Task :app:mergeMagazaDebugResources
+> Task :app:parseMagazaDebugLocalResources
+> Task :app:processMagazaDebugMainManifest
+> Task :app:processMagazaDebugManifest
+> Task :app:mergeMagazaDebugShaders
+> Task :app:processMagazaDebugManifestForPackage
+> Task :app:compileMagazaDebugShaders NO-SOURCE
+> Task :app:generateMagazaDebugAssets UP-TO-DATE
+> Task :app:mergeMagazaDebugAssets
+> Task :app:compressMagazaDebugAssets
+> Task :app:desugarMagazaDebugFileDependencies
+> Task :app:processMagazaDebugJavaRes NO-SOURCE
+> Task :app:checkMagazaDebugDuplicateClasses
+> Task :app:mergeLibDexMagazaDebug
+> Task :app:mergeMagazaDebugJniLibFolders
+> Task :app:processMagazaDebugResources
+> Task :app:mergeMagazaDebugNativeLibs NO-SOURCE
+> Task :app:mergeMagazaDebugJavaResource
+
+> Task :app:compileMagazaDebugJavaWithJavac
+Note: /home/runner/work/meydan-nobeti/meydan-nobeti/android/app/src/main/java/com/tekeligame/meydannobeti/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:dexBuilderMagazaDebug
+> Task :app:mergeMagazaDebugGlobalSynthetics
+> Task :app:stripMagazaDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningMagazaDebug
+> Task :app:writeMagazaDebugAppMetadata
+> Task :app:writeMagazaDebugSigningConfigVersions
+> Task :app:preMagazaDebugAndroidTestBuild SKIPPED
+> Task :app:generateMagazaDebugAndroidTestResValues
+> Task :app:extractProguardFiles
+> Task :app:bundleMagazaDebugClassesToCompileJar
+> Task :app:mergeProjectDexMagazaDebug
+> Task :app:generateMagazaDebugLintReportModel
+> Task :app:generateMagazaDebugAndroidTestLintModel
+> Task :app:preMagazaDebugUnitTestBuild
+> Task :app:generateMagazaDebugUnitTestLintModel
+> Task :app:mergeExtDexMagazaDebug
+> Task :app:packageMagazaDebug
+> Task :app:createMagazaDebugApkListingFileRedirect
+> Task :app:assembleMagazaDebug
+> Task :app:preMagazaReleaseBuild
+> Task :app:generateMagazaReleaseResValues
+> Task :app:mapMagazaReleaseSourceSetPaths
+> Task :app:generateMagazaReleaseResources
+> Task :app:mergeMagazaReleaseResources
+> Task :app:createMagazaReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksMagazaRelease
+> Task :app:processMagazaReleaseMainManifest
+> Task :app:processMagazaReleaseManifest
+> Task :app:processApplicationManifestMagazaReleaseForBundle
+> Task :app:checkMagazaReleaseAarMetadata
+> Task :app:packageMagazaReleaseResources
+> Task :app:parseMagazaReleaseLocalResources
+> Task :app:processMagazaReleaseManifestForPackage
+> Task :app:processMagazaReleaseResources
+> Task :app:bundleMagazaReleaseResources
+> Task :app:extractMagazaReleaseVersionControlInfo
+> Task :app:checkMagazaReleaseDuplicateClasses
+> Task :app:generateMagazaReleaseBuildConfig
+> Task :app:javaPreCompileMagazaRelease
+
+> Task :app:compileMagazaReleaseJavaWithJavac
+Note: /home/runner/work/meydan-nobeti/meydan-nobeti/android/app/src/main/java/com/tekeligame/meydannobeti/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:lintAnalyzeMagazaDebugUnitTest
+> Task :app:lintAnalyzeMagazaDebugAndroidTest
+> Task :app:dexBuilderMagazaRelease
+> Task :app:desugarMagazaReleaseFileDependencies
+> Task :app:mergeMagazaReleaseStartupProfile
+> Task :app:mergeMagazaReleaseShaders
+> Task :app:compileMagazaReleaseShaders NO-SOURCE
+> Task :app:generateMagazaReleaseAssets UP-TO-DATE
+> Task :app:mergeMagazaReleaseAssets
+> Task :app:processMagazaReleaseJavaRes NO-SOURCE
+> Task :app:mergeMagazaReleaseGlobalSynthetics
+> Task :app:mergeMagazaReleaseJniLibFolders
+> Task :app:mergeMagazaReleaseNativeLibs NO-SOURCE
+> Task :app:stripMagazaReleaseDebugSymbols NO-SOURCE
+> Task :app:writeMagazaReleaseAppMetadata
+> Task :app:mergeMagazaReleaseArtProfile
+> Task :app:collectMagazaReleaseDependencies
+> Task :app:configureMagazaReleaseDependencies
+> Task :app:extractMagazaReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeMagazaReleaseJavaResource
+> Task :app:generateMagazaReleaseLintVitalReportModel
+> Task :app:lintVitalAnalyzeMagazaRelease
+> Task :app:parseMagazaReleaseIntegrityConfig
+> Task :app:lintVitalReportMagazaRelease
+> Task :app:lintVitalMagazaRelease
+> Task :app:mergeExtDexMagazaRelease
+> Task :app:lintAnalyzeMagazaDebug
+
+> Task :app:lintReportMagazaDebug
+Wrote HTML report to file:///home/runner/work/meydan-nobeti/meydan-nobeti/android/app/build/reports/lint-results-magazaDebug.html
+
+> Task :app:lintMagazaDebug
+> Task :app:mergeDexMagazaRelease
+> Task :app:buildMagazaReleasePreBundle
+> Task :app:compileMagazaReleaseArtProfile
+> Task :app:packageMagazaReleaseBundle
+> Task :app:signMagazaReleaseBundle
+> Task :app:produceMagazaReleaseBundleIdeListingFile
+> Task :app:createMagazaReleaseBundleListingFileRedirect
+> Task :app:bundleMagazaRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798611054223.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/meydan-nobeti/meydan-nobeti/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 48s
+90 actionable tasks: 90 executed

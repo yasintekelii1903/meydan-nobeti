@@ -1,0 +1,20 @@
+karsilama 5
+dil false | Meydan Nöbeti | en-US | 915 | 412 | --g-top: 0px; --g-right: 0px; --g-bottom: 0px; --g-left: 52px;
+kopruler object,object,object
+google com.tekeligame.meydannobeti/.MainActivity Bu telefonda Google hesabı bulunamadı. Telefonun ayarlarından hesap ekleyip tekrar dene.
+dil degistir 1
+geri hesabi kapatti True
+pano deneme 123 link https://play.google.com/store/apps/details?id=com.tekeligame.meydannobeti
+fotograf True
+odul ekrani com.tekeligame.meydannobeti/com.google.android.libraries.ads.mobile.sdk.common.AdActivity
+kapandi True
+odul verildi kalan 9
+gecis ekrani com.tekeligame.meydannobeti/com.google.android.libraries.ads.mobile.sdk.common.AdActivity bekliyor
+kapandi True
+gecis devam sayac 0
+geri sonrasi com.tekeligame.meydannobeti/.MainActivity
+donus com.tekeligame.meydannobeti/.MainActivity Meydan Nöbeti
+dil false,Meydan Nöbeti
+surec 2448
+cokme 0
+js hatalari 0
